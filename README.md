@@ -14,6 +14,7 @@ I am a **Full-Stack & AI Systems Developer** based in **Jaunpur, India**, specia
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| 🌐 **[Anurag Portfolio](https://github.com/anuraaag23/anurag-portfolio)** | Interactive 3D Liquid Glass portfolio showcase with playable gramophone, RyperOS desktop laptop, dual dark/light themes, and smooth mobile UI. *(Live showcase — closed source)* | `Interactive 3D` `Liquid Glass` `Closed Source` |
 | 🧠 **[RYPER-AI-OS](https://github.com/anuraaag23/RYPER-AI-OS)** | Privacy-first offline-capable AI desktop assistant for Windows with local LLM inference, voice interaction, and permission-controlled system automation. | `TypeScript` `Local LLM` `Desktop AI` |
 | 💬 **[WhatsApp Automation Platform](https://github.com/anuraaag23/whatsapp-automation-platform)** | Production-ready automation engine for WhatsApp workflows, bulk messaging pipelines, and scheduled bot interactions. | `TypeScript` `Node.js` `Automation` |
 | ⚡ **[Pookie Chat](https://github.com/anuraaag23/pookie-chat)** | Interactive real-time conversational chat application built with modern reactive web components. | `TypeScript` `Full-Stack` `Realtime` |
